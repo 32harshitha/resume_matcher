@@ -1,0 +1,31 @@
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated files
+outputs/
+
+# Sample resumes
+data/sample_resumes/
+
+# Test cache
+.pytest_cache/
+# IDE settings
+.vscode/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Environment files
+.env.*
+
+# Python distribution
+build/
+dist/
+*.egg-info/
